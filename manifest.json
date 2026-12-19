@@ -1,0 +1,13 @@
+{
+  "name": "حِفْظ | HIFDH",
+  "short_name": "حِفْظ",
+  "description": "رحلتك مع القرآن، آيةً آية، حتى الإتقان",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#fbf7ee",
+  "theme_color": "#0f5d4f",
+  "icons": [{ "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

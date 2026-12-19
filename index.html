@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>حِفْظ | HIFDH</title>
+<meta name="description" content="حِفْظ منصة ذكية لحفظ القرآن الكريم ومراجعته وإتقانه.">
+<meta name="theme-color" content="#0f5d4f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="#home" class="brand" aria-label="الرئيسية"><span class="brand-ar">حِفْظ</span><small>HIFDH</small></a>
+  <button id="themeBtn" class="icon-btn" type="button" aria-label="تبديل المظهر ليلي ونهاري">◐</button>
+</header>
+<main id="view" class="view"><p class="empty">جارٍ تحميل المنصة…</p></main>
+<nav class="bottomnav" id="nav" aria-label="التنقل الرئيسي"></nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/storage.js"></script>
+<script src="js/quran.js"></script>
+<script src="js/memorize.js"></script>
+<script src="js/tests.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
